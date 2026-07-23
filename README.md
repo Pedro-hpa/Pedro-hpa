@@ -2,7 +2,8 @@
 
 ![Badge](https://img.shields.io/badge/Desenvolvedor%20FullStack%20--%20em%20formação-blue)
 
-Me chamo **Pedro Henrique**, tenho 25 anos, sou natural de **Nova Iguaçu/RJ**, e atualmente curso **Análise e Desenvolvimento de Sistemas** pela **Universidade Estácio de Sá**.  
+Olá! Me chamo **Pedro Henrique**, tenho 25 anos e sou natural de **Nova Iguaçu/RJ**. Sou formado em **Análise e Desenvolvimento de Sistemas** pela **Universidade Estácio de Sá**, concluído em **2026**.
+  
 Sou apaixonado por tecnologia e sempre busco aplicar meus conhecimentos em projetos práticos, com foco em **inovação**, **automação** e **resolução de problemas reais**.
 
 ---
