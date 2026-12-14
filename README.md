@@ -1,6 +1,6 @@
 # Pedro Henrique Andrade
 
-![Badge](https://img.shields.io/badge/Desenvolvedor%20FullStack%20--%20em%20formação-blue)
+![Badge](https://img.shields.io/badge/Desenvolvedor%20FullStack%20--%20formado-blue)
 
 Olá! Me chamo **Pedro Henrique Andrade**, tenho 25 anos e sou de **Nova Iguaçu/RJ**. Sou graduado em **Análise e Desenvolvimento de Sistemas** pela **Universidade Estácio de Sá** (concluído em **2026**).
 
@@ -60,9 +60,9 @@ Atuo com foco em **desenvolvimento back-end**, **segurança de aplicações (App
 ![Next.js](https://img.shields.io/badge/-Next.js-000?style=flat&logo=nextdotjs)
 
 **Segurança, Infraestrutura & Dados**  
-![Linux](https://shields.io)
-![Kali Linux](https://shields.io)
-![PostgreSQL](https://shields.io)
+![Linux](img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Kali Linux](img.shields.io/badge/-Kali%20Linux-557C94?style=flat&logo=kalilinux&logoColor=white)
+![PostgreSQL](img.shields.io/badge/-PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![Power BI](https://img.shields.io/badge/-Power%20BI-F2C811?style=flat&logo=power-bi&logoColor=black)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
