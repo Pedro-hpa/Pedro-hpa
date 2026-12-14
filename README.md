@@ -1,7 +1,5 @@
 # Pedro Henrique Andrade
 
-![Badge](img.shields.io/badge/Desenvolvedor_Backend_%26_AppSec-0A66C2?style=for-the-badge)
-
 Olá! Me chamo **Pedro Henrique Andrade**, tenho 25 anos e sou de **Nova Iguaçu/RJ**. Sou graduado em **Análise e Desenvolvimento de Sistemas** pela **Universidade Estácio de Sá** (concluído em **2026**).
 
 Atuo com foco em **desenvolvimento back-end**, **segurança de aplicações (AppSec)**, **automação de processos** e **agentes de IA**, transformando problemas operacionais e desafios de segurança em soluções práticas e eficientes.
